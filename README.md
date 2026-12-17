@@ -12,3 +12,6 @@ A brief description of what this project does and who it's for
 ## 🛠 Skills
 Java,github,jira software
 
+## 🚀 About Me 
+
+I am currently pursuing TY.Bsc.computer science at sarhad college of arts,commerce and science  
